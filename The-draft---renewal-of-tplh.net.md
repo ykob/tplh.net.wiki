@@ -1,6 +1,4 @@
-# The draft - renewal of tplh.net 
-
-## The website structure
+# The website structure
 - Home
 - Works
     - hassyadai.inc
